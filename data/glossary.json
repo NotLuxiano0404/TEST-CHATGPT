@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "terms": [
+    {
+      "term": "accesibilidad",
+      "definition": "Diseño que permite que personas con distintas capacidades puedan utilizar y comprender la interfaz."
+    },
+    {
+      "term": "caché",
+      "definition": "Copia temporal de recursos que permite acelerar cargas o recuperar contenido sin conexión."
+    },
+    {
+      "term": "catálogo",
+      "definition": "Conjunto organizado de fichas descriptivas que se pueden buscar y consultar."
+    },
+    {
+      "term": "cuaderno local",
+      "definition": "Documento de notas guardado en el almacenamiento del navegador, sin enviarse a un servidor."
+    },
+    {
+      "term": "exportación",
+      "definition": "Creación de un archivo descargable con datos seleccionados."
+    },
+    {
+      "term": "importación",
+      "definition": "Lectura de un archivo de respaldo para recuperar datos compatibles."
+    },
+    {
+      "term": "localStorage",
+      "definition": "Mecanismo del navegador para guardar pequeños datos entre visitas."
+    },
+    {
+      "term": "manifiesto web",
+      "definition": "Archivo JSON que describe nombre, iconos y modo de presentación de una aplicación web instalable."
+    },
+    {
+      "term": "PWA",
+      "definition": "Aplicación web progresiva que puede ofrecer instalación y algunas funciones del navegador."
+    },
+    {
+      "term": "service worker",
+      "definition": "Script del navegador que puede interceptar solicitudes y administrar recursos almacenados en caché."
+    },
+    {
+      "term": "filtro",
+      "definition": "Regla que reduce una lista para mostrar solo los elementos que cumplen una condición."
+    },
+    {
+      "term": "marcador",
+      "definition": "Referencia guardada para regresar a una sección o posición concreta."
+    },
+    {
+      "term": "respaldo",
+      "definition": "Copia de datos creada para poder restaurarlos más adelante."
+    },
+    {
+      "term": "sesión de enfoque",
+      "definition": "Periodo de tiempo reservado para concentrarse en una tarea."
+    },
+    {
+      "term": "tema visual",
+      "definition": "Conjunto de colores y estilos que modifica la apariencia de componentes de la interfaz."
+    }
+  ]
+}
