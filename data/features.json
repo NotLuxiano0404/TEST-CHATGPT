@@ -1,6 +1,6 @@
 {
   "project": "TEST-CHATGPT",
-  "version": 1,
+  "version": 2,
   "features": [
     {
       "id": "command-palette",
@@ -51,6 +51,56 @@
       "id": "offline-pwa",
       "name": "modo sin conexión e instalación",
       "storage": "cache API"
+    },
+    {
+      "id": "task-board",
+      "name": "tablero de tareas personales",
+      "storage": "localStorage:test-chatgpt-v2-tasks"
+    },
+    {
+      "id": "multi-notebooks",
+      "name": "cuadernos múltiples",
+      "storage": "localStorage:test-chatgpt-v2-books"
+    },
+    {
+      "id": "visual-themes",
+      "name": "temas visuales para herramientas",
+      "storage": "localStorage:test-chatgpt-v2-theme"
+    },
+    {
+      "id": "search-history",
+      "name": "historial de búsqueda del catálogo",
+      "storage": "localStorage:test-chatgpt-v2-searches"
+    },
+    {
+      "id": "reading-bookmarks",
+      "name": "marcadores de posición de lectura",
+      "storage": "localStorage:test-chatgpt-v2-marks"
+    },
+    {
+      "id": "focus-timer",
+      "name": "temporizador de concentración",
+      "storage": "en memoria de la pestaña"
+    },
+    {
+      "id": "random-discovery",
+      "name": "descubrimiento aleatorio de fichas",
+      "storage": "none"
+    },
+    {
+      "id": "project-glossary",
+      "name": "glosario consultable desde JSON",
+      "storage": "data/glossary.json"
+    },
+    {
+      "id": "local-dashboard",
+      "name": "panel de métricas locales",
+      "storage": "lectura local de métricas"
+    },
+    {
+      "id": "tools-backup",
+      "name": "respaldo e importación de herramientas",
+      "storage": "archivo JSON local"
     }
   ]
 }
