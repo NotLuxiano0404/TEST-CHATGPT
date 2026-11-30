@@ -242,6 +242,24 @@
     }
 
 
+    /* laboratorio de ideas */
+    .ideas-panel .details-inner{max-width:1080px}
+    .ideas-intro{max-width:620px;margin:0 auto 24px;text-align:center;color:var(--muted)}
+    .ideas-search-label{display:block;max-width:720px;margin:0 auto 8px;color:#f4dce3;font-size:.85rem;font-weight:750}
+    .ideas-search{display:block;width:100%;max-width:720px;margin:0 auto 16px;padding:14px 16px;border:1px solid #673047;border-radius:12px;background:#10070a;color:white;font:inherit}
+    .ideas-search:focus{outline:2px solid #ff7898;outline-offset:2px}
+    .ideas-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 22px}
+    .idea-filter{padding:8px 12px;border:1px solid #633047;border-radius:99px;background:#24101a;color:#f7dce4;font:inherit;font-size:.8rem;cursor:pointer}
+    .idea-filter.active,.idea-filter[aria-pressed="true"]{background:#7f1737;border-color:#ff7898;color:white}
+    .ideas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .idea-card{position:relative;min-height:180px;padding:20px;border:1px solid #512033;border-radius:17px;background:linear-gradient(145deg,#24101a,#16090e)}
+    .idea-number{position:absolute;top:14px;right:16px;color:#ff91aa;font-size:.78rem;font-weight:850;letter-spacing:.08em}
+    .idea-category{display:inline-block;padding:4px 8px;border-radius:99px;background:#d3264f20;color:#ff9bb2;font-size:.67rem;font-weight:800}
+    .idea-card h3{margin:15px 0 7px;font-size:1rem}
+    .idea-card p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.55}
+    .ideas-count,.ideas-empty{text-align:center;color:#c9aeb6;margin:20px 0 0;font-size:.86rem}
+    @media(max-width:850px){.ideas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:520px){.ideas-grid{grid-template-columns:1fr}.idea-card{min-height:unset}.ideas-filters{gap:6px}.idea-filter{font-size:.74rem;padding:7px 10px}}
     .category-tile{text-align:left;align-items:flex-start}
     .category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 auto 28px;max-width:850px}.category-tile{min-height:170px;padding:24px;border:1px solid #5a263d;border-radius:20px;background:linear-gradient(145deg,#2b1020,#17090f);display:flex;flex-direction:column;justify-content:center;gap:10px;transition:transform .2s,border-color .2s}.category-tile:hover{transform:translateY(-3px);border-color:#f15a7c}.category-label{font-size:.7rem;color:#ff91aa;text-transform:uppercase;letter-spacing:.12em;font-weight:800}.category-tile strong{font-size:1.45rem;text-transform:uppercase}.category-tile>span:last-child{font-size:.85rem;color:#c9aeb6}.category-tile b{color:#ff91aa;margin-left:5px}.category-soon{border-style:dashed;background:#170b11;opacity:.85}.category-detail-head{margin-top:38px}@media(max-width:600px){.category-grid{grid-template-columns:1fr;gap:10px}.category-tile{min-height:130px;padding:20px}}
 
@@ -638,7 +656,7 @@
           </div>
         </section>
       </div>
-      <div class="links" id="links"><a href="#inicio">Inicio</a><a href="#detalles">Detalles</a><a href="#novedades">Novedades</a><a href="#preguntas-frecuentes">Preguntas frecuentes</a><a href="#info-oficial">Información oficial</a><a href="#favoritos">Favoritos</a><a class="nav-cta" href="#catalogo">Catálogo</a></div>
+      <div class="links" id="links"><a href="#inicio">Inicio</a><a href="#detalles">Detalles</a><a href="#novedades">Novedades</a><a href="#preguntas-frecuentes">Preguntas frecuentes</a><a href="#ideas">Laboratorio</a><a href="#info-oficial">Información oficial</a><a href="#favoritos">Favoritos</a><a class="nav-cta" href="#catalogo">Catálogo</a></div>
     </nav>
   </header>
   <main id="main-content" tabindex="-1">
@@ -754,6 +772,29 @@
           <details class="faq-item"><summary>¿Cómo se actualiza el catálogo?</summary><p>Las novedades aparecen cuando se publica una nueva versión del sitio.</p></details>
           <details class="faq-item"><summary>¿Dónde puedo consultar opciones autorizadas?</summary><p>Consulta directamente los canales oficiales de cada plataforma.</p></details>
         </section>
+        </div>
+      </section>
+      <section class="details-panel ideas-panel" id="ideas" hidden aria-labelledby="ideas-title">
+        <div class="details-inner">
+          <span class="kicker">zona experimental</span>
+          <h2 id="ideas-title">laboratorio de ideas.</h2>
+          <p class="ideas-intro">Un espacio para explorar posibles mejoras y nuevas herramientas para el proyecto.</p>
+          <label class="ideas-search-label" for="ideas-search">Buscar propuestas</label>
+          <input class="ideas-search" id="ideas-search" type="search" placeholder="Escribe una idea o categoría..." autocomplete="off">
+          <div class="ideas-filters" role="group" aria-label="Filtrar propuestas">
+            <button type="button" class="idea-filter active" data-idea-filter="all" aria-pressed="true">Todas</button>
+            <button type="button" class="idea-filter" data-idea-filter="organización" aria-pressed="false">Organización</button>
+            <button type="button" class="idea-filter" data-idea-filter="personalización" aria-pressed="false">Personalización</button>
+            <button type="button" class="idea-filter" data-idea-filter="accesibilidad" aria-pressed="false">Accesibilidad</button>
+            <button type="button" class="idea-filter" data-idea-filter="información" aria-pressed="false">Información</button>
+            <button type="button" class="idea-filter" data-idea-filter="privacidad" aria-pressed="false">Privacidad</button>
+            <button type="button" class="idea-filter" data-idea-filter="exploración" aria-pressed="false">Exploración</button>
+            <button type="button" class="idea-filter" data-idea-filter="ayuda" aria-pressed="false">Ayuda</button>
+            <button type="button" class="idea-filter" data-idea-filter="comunidad" aria-pressed="false">Comunidad</button>
+          </div>
+          <div class="ideas-grid" id="ideas-grid"><article class="idea-card" data-idea-category="exploración"><span class="idea-number">01</span><span class="idea-category">Exploración</span><h3>Comparador de fichas</h3><p>Compara características informativas de dos fichas lado a lado.</p></article><article class="idea-card" data-idea-category="organización"><span class="idea-number">02</span><span class="idea-category">Organización</span><h3>Colecciones personalizadas</h3><p>Agrupa favoritos en colecciones creadas por el visitante.</p></article><article class="idea-card" data-idea-category="organización"><span class="idea-number">03</span><span class="idea-category">Organización</span><h3>Etiquetas propias</h3><p>Añade etiquetas locales para clasificar elementos guardados.</p></article><article class="idea-card" data-idea-category="organización"><span class="idea-number">04</span><span class="idea-category">Organización</span><h3>Notas privadas locales</h3><p>Escribe notas que permanecen únicamente en el navegador actual.</p></article><article class="idea-card" data-idea-category="organización"><span class="idea-number">05</span><span class="idea-category">Organización</span><h3>Historial con filtros</h3><p>Consulta elementos vistos por fecha y categoría.</p></article><article class="idea-card" data-idea-category="estadísticas"><span class="idea-number">06</span><span class="idea-category">Estadísticas</span><h3>Panel de actividad</h3><p>Resume búsquedas, fichas consultadas y favoritos guardados localmente.</p></article><article class="idea-card" data-idea-category="navegación"><span class="idea-number">07</span><span class="idea-category">Navegación</span><h3>Búsquedas recientes</h3><p>Recupera rápidamente términos usados en el buscador.</p></article><article class="idea-card" data-idea-category="accesibilidad"><span class="idea-number">08</span><span class="idea-category">Accesibilidad</span><h3>Atajos de teclado</h3><p>Accede a las áreas principales mediante combinaciones sencillas.</p></article><article class="idea-card" data-idea-category="accesibilidad"><span class="idea-number">09</span><span class="idea-category">Accesibilidad</span><h3>Modo lectura</h3><p>Presenta textos y detalles con menos elementos visuales alrededor.</p></article><article class="idea-card" data-idea-category="personalización"><span class="idea-number">10</span><span class="idea-category">Personalización</span><h3>Temas de color</h3><p>Permite elegir entre varias paletas visuales predefinidas.</p></article><article class="idea-card" data-idea-category="personalización"><span class="idea-number">11</span><span class="idea-category">Personalización</span><h3>Diseños de catálogo</h3><p>Alterna entre vista de tarjetas compactas y vista detallada.</p></article><article class="idea-card" data-idea-category="exploración"><span class="idea-number">12</span><span class="idea-category">Exploración</span><h3>Vista de comparación rápida</h3><p>Marca fichas para revisarlas juntas sin salir del catálogo.</p></article><article class="idea-card" data-idea-category="ayuda"><span class="idea-number">13</span><span class="idea-category">Ayuda</span><h3>Guía para nuevos visitantes</h3><p>Recorrido breve que explica las secciones principales.</p></article><article class="idea-card" data-idea-category="ayuda"><span class="idea-number">14</span><span class="idea-category">Ayuda</span><h3>Glosario de términos</h3><p>Define palabras frecuentes relacionadas con las fichas y categorías.</p></article><article class="idea-card" data-idea-category="información"><span class="idea-number">15</span><span class="idea-category">Información</span><h3>Centro de novedades filtrable</h3><p>Permite ordenar las actualizaciones por tema y fecha.</p></article><article class="idea-card" data-idea-category="información"><span class="idea-number">16</span><span class="idea-category">Información</span><h3>Registro de cambios visual</h3><p>Muestra diferencias destacadas entre versiones publicadas.</p></article><article class="idea-card" data-idea-category="información"><span class="idea-number">17</span><span class="idea-category">Información</span><h3>Verificador de enlaces</h3><p>Comprueba enlaces informativos y señala los que necesitan revisión.</p></article><article class="idea-card" data-idea-category="información"><span class="idea-number">18</span><span class="idea-category">Información</span><h3>Panel de fuentes</h3><p>Organiza fuentes oficiales por tipo y fecha de consulta.</p></article><article class="idea-card" data-idea-category="comunidad"><span class="idea-number">19</span><span class="idea-category">Comunidad</span><h3>Sugerencias por categoría</h3><p>Permite enviar ideas asociadas a una sección concreta.</p></article><article class="idea-card" data-idea-category="comunidad"><span class="idea-number">20</span><span class="idea-category">Comunidad</span><h3>Votación local de ideas</h3><p>Permite marcar propuestas favoritas en este dispositivo.</p></article><article class="idea-card" data-idea-category="privacidad"><span class="idea-number">21</span><span class="idea-category">Privacidad</span><h3>Exportar preferencias</h3><p>Guarda ajustes de visualización en un archivo local.</p></article><article class="idea-card" data-idea-category="privacidad"><span class="idea-number">22</span><span class="idea-category">Privacidad</span><h3>Importar preferencias</h3><p>Restaura ajustes desde un archivo compatible.</p></article><article class="idea-card" data-idea-category="privacidad"><span class="idea-number">23</span><span class="idea-category">Privacidad</span><h3>Respaldo de actividad</h3><p>Exporta favoritos, notas y colecciones en un archivo local.</p></article><article class="idea-card" data-idea-category="privacidad"><span class="idea-number">24</span><span class="idea-category">Privacidad</span><h3>Panel de privacidad</h3><p>Explica qué datos se guardan localmente y qué servicios externos intervienen.</p></article><article class="idea-card" data-idea-category="ayuda"><span class="idea-number">25</span><span class="idea-category">Ayuda</span><h3>Modo demostración guiada</h3><p>Abre ejemplos ficticios para conocer las funciones sin realizar acciones externas.</p></article></div>
+          <p class="ideas-count" id="ideas-count" role="status" aria-live="polite">25 propuestas</p>
+          <p class="ideas-empty" id="ideas-empty" hidden>No hay propuestas que coincidan con la búsqueda.</p>
         </div>
       </section>
       <section class="details-panel official-panel" id="info-oficial" hidden aria-labelledby="official-title">
@@ -1053,6 +1094,50 @@
         categoryLink.setAttribute('aria-expanded','false');
         goToCatalogPage(1);
         catalogViewport.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+    // laboratorio de ideas: búsqueda y filtros locales, sin enviar datos.
+    const ideasPanel=document.getElementById('ideas');
+    const ideasSearch=document.getElementById('ideas-search');
+    const ideaCards=[...document.querySelectorAll('.idea-card')];
+    const ideaFilters=[...document.querySelectorAll('[data-idea-filter]')];
+    const ideasCount=document.getElementById('ideas-count');
+    const ideasEmpty=document.getElementById('ideas-empty');
+    let activeIdeaFilter='all';
+    function filterIdeas(){
+      const query=ideasSearch.value.trim().toLocaleLowerCase('es');
+      let visible=0;
+      ideaCards.forEach(card=>{
+        const category=card.dataset.ideaCategory;
+        const matchesCategory=activeIdeaFilter==='all'||category===activeIdeaFilter;
+        const matchesQuery=card.textContent.toLocaleLowerCase('es').includes(query);
+        card.hidden=!(matchesCategory&&matchesQuery);
+        if(!card.hidden)visible++;
+      });
+      ideasCount.textContent=visible+' de '+ideaCards.length+' propuestas';
+      ideasEmpty.hidden=visible!==0;
+    }
+    ideasSearch.addEventListener('input',filterIdeas);
+    ideaFilters.forEach(button=>button.addEventListener('click',()=>{
+      activeIdeaFilter=button.dataset.ideaFilter;
+      ideaFilters.forEach(item=>{
+        const active=item===button;
+        item.classList.toggle('active',active);
+        item.setAttribute('aria-pressed',String(active));
+      });
+      filterIdeas();
+    }));
+    links.querySelectorAll('a[href="#ideas"]').forEach(link=>{
+      link.addEventListener('click',event=>{
+        event.preventDefault();
+        showCatalog();
+        detailsPanel.hidden=true;
+        officialPanel.hidden=true;
+        robloxPanel.hidden=true;
+        categoryLink.setAttribute('aria-expanded','false');
+        ideasPanel.hidden=false;
+        history.replaceState(null,'','#ideas');
+        requestAnimationFrame(()=>ideasPanel.scrollIntoView({behavior:accessPrefs.motion?'smooth':'auto',block:'start'}));
       });
     });
     links.querySelectorAll('a[href="#info-oficial"]').forEach(link=>{
