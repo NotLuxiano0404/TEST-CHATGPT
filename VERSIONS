@@ -95,3 +95,15 @@ NOTAS
 - las versiones v1.0 a v8.9 conservan el historial previamente documentado.
 - v9.0 y v9.1 se registran sin descripción de cambios, según lo indicado para esta actualización.
 - afterstore mantiene su carácter informativo y demostrativo. los artículos no están disponibles para compra desde este sitio.
+
+
+## cambios del laboratorio TEST-CHATGPT
+
+las entradas siguientes documentan únicamente este repositorio de pruebas. no modifican ni describen versiones del repositorio original AfterStore.
+
+- laboratorio ampliado a 100 propuestas con búsqueda, filtros, guardado local y exportación de ideas.
+- incorporación de herramientas modulares en `assets/js/extra-features.js` y `assets/css/extra-features.css`.
+- incorporación de paleta de comandos, notas locales, comparador informativo, progreso de lectura, acceso al inicio, racha de visitas, ayuda de teclado, avisos accesibles y resumen de actividad.
+- incorporación de manifiesto PWA, service worker, icono vectorial y página alternativa sin conexión.
+- documentación técnica y listado estructurado de funcionalidades en `docs/NEW-FEATURES.md` y `data/features.json`.
+- actualización de la documentación principal para reflejar la estructura y las limitaciones reales del proyecto.
