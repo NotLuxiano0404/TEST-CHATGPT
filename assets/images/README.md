@@ -1,35 +1,38 @@
-# recursos gráficos de afterstore
+# recursos gráficos de TEST-CHATGPT
 
-esta carpeta contiene las imágenes utilizadas por la interfaz del sitio.
+esta carpeta conserva los recursos visuales heredados de la interfaz demostrativa. los archivos de imagen se mantienen con sus nombres y bytes originales para no romper referencias existentes ni alterar logotipos o fotografías.
 
-## archivos actuales
+## inventario
 
-| archivo | uso |
-| --- | --- |
-| `afterstorelogo1.png` | logotipo de afterstore; aparece en la identidad visual, la cabecera, la portada, la pantalla de carga y el pie de página. |
-| `robloxlogo1.png` | logotipo de roblox utilizado en la categoría y en la sección de artículos. |
-| `robuxlogo1.png` | icono gráfico de las tarjetas y fichas demostrativas de cantidades de robux. |
-| `robloxbackground1.jpeg` | imagen de fondo utilizada en la tarjeta de la categoría roblox. |
-| ` afterstorebackground1.jpeg` | fondo fotográfico de la portada y del catálogo. el nombre del archivo contiene un espacio inicial; las rutas css lo representan como `%20afterstorebackground1.jpeg`. |
+| archivo | formato | uso |
+| --- | --- | --- |
+| `afterstorelogo1.png` | png | identidad visual de afterstore en cabecera, portada y pantalla de carga. |
+| `robloxlogo1.png` | png | identificador visual de la categoría roblox. |
+| `robuxlogo1.png` | png | icono de las tarjetas de cantidades demostrativas. |
+| `robloxbackground1.jpeg` | jpeg | imagen de fondo de la tarjeta de categoría roblox. |
+| ` afterstorebackground1.jpeg` | jpeg | fondo fotográfico de portada y catálogo; conserva un espacio inicial en el nombre. |
 
-## cómo utilizar las imágenes
+## rutas
 
-desde `index.html`, utiliza rutas relativas a la raíz del repositorio. por ejemplo:
+utiliza rutas relativas a la raíz del repositorio. ejemplos:
 
 ```html
-<img src="assets/images/afterstorelogo1.png" alt="Logo de Afterstore">
-<img src="assets/images/robloxlogo1.png" alt="Roblox">
+<img src="assets/images/afterstorelogo1.png" alt="logo de afterstore">
+<img src="assets/images/robloxlogo1.png" alt="roblox">
 <img src="assets/images/robuxlogo1.png" alt="">
 ```
 
-añade texto alternativo descriptivo cuando la imagen aporte información. para imágenes decorativas, utiliza `alt=""`.
+la imagen decorativa que tiene un espacio inicial se referencia como `assets/images/%20afterstorebackground1.jpeg` cuando se utiliza en una url.
 
-## recomendaciones
+## criterios de mantenimiento
 
-- conserva los nombres existentes para no romper las rutas utilizadas por el sitio.
-- si renombras el archivo de fondo que comienza con un espacio, actualiza también todas sus referencias en `index.html`.
-- optimiza el peso de las imágenes para favorecer la carga en móviles.
-- utiliza png, webp o jpg según las necesidades de transparencia y calidad.
-- actualiza este documento cuando agregues, elimines o reemplaces recursos.
+- no renombres los archivos existentes sin actualizar todas sus referencias.
+- utiliza texto alternativo descriptivo cuando la imagen comunique información; para decoración, usa `alt=""`.
+- comprime imágenes nuevas antes de agregarlas y elige png cuando necesites transparencia.
+- conserva una copia original antes de realizar una edición visual.
+- no sustituyas logotipos de marcas por versiones inventadas ni sugieras afiliaciones que no existan.
+- las imágenes existentes son recursos estáticos; las funciones PWA utilizan aparte el icono vectorial `assets/icons/app-icon.svg`.
 
-los archivos de esta carpeta son recursos visuales. la estructura y el comportamiento de la página se mantienen principalmente en `index.html`.
+## relación con las nuevas funciones
+
+el módulo de funciones adicionales no modifica estos recursos. el icono de instalación está separado en `assets/icons/`, los estilos viven en `assets/css/` y la lógica en `assets/js/`.
