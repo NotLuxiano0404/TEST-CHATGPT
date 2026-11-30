@@ -17,7 +17,7 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 - herramientas de accesibilidad: tamaño de texto, contraste y reducción de movimiento.
 
 ### laboratorio de ideas
-- 200 propuestas numeradas.
+- 300 propuestas numeradas, almacenadas en `data/ideas.json` y renderizadas con JavaScript.
 - buscador y filtros por categoría.
 - guardado local de ideas, exportación y limpieza de la lista.
 - cada tarjeta tiene su propio control para guardar la propuesta.
@@ -44,11 +44,22 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 19. panel de métricas locales.
 20. respaldo e importación de herramientas.
 
+## refactor y utilidades
+
+- 100 ideas nuevas (201–300), sin tarjetas escritas directamente en HTML.
+- estilos principales separados en `assets/css/site.css`.
+- 50 módulos JavaScript de utilidades y un índice común: `window.TestChatGPTToolkit`.
+- el service worker v3 precarga los recursos nuevos.
+
 ## estructura
 
 ```text
 .
 ├── index.html
+├── assets/css/site.css
+├── assets/js/ideas-lab.js
+├── assets/js/toolkit/ (50 módulos + índice)
+├── data/ideas.json
 ├── README.md
 ├── VERSIONS
 ├── manifest.webmanifest

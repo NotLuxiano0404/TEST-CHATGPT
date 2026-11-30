@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Comparador de fichas",
+    "description": "Compara características informativas de dos fichas lado a lado."
+  },
+  {
+    "id": 2,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Colecciones personalizadas",
+    "description": "Agrupa favoritos en colecciones creadas por el visitante."
+  },
+  {
+    "id": 3,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Etiquetas propias",
+    "description": "Añade etiquetas locales para clasificar elementos guardados."
+  },
+  {
+    "id": 4,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Notas privadas locales",
+    "description": "Escribe notas que permanecen únicamente en el navegador actual."
+  },
+  {
+    "id": 5,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Historial con filtros",
+    "description": "Consulta elementos vistos por fecha y categoría."
+  },
+  {
+    "id": 6,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Panel de actividad",
+    "description": "Resume búsquedas, fichas consultadas y favoritos guardados localmente."
+  },
+  {
+    "id": 7,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Búsquedas recientes",
+    "description": "Recupera rápidamente términos usados en el buscador."
+  },
+  {
+    "id": 8,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Atajos de teclado",
+    "description": "Accede a las áreas principales mediante combinaciones sencillas."
+  },
+  {
+    "id": 9,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Modo lectura",
+    "description": "Presenta textos y detalles con menos elementos visuales alrededor."
+  },
+  {
+    "id": 10,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Temas de color",
+    "description": "Permite elegir entre varias paletas visuales predefinidas."
+  },
+  {
+    "id": 11,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Diseños de catálogo",
+    "description": "Alterna entre vista de tarjetas compactas y vista detallada."
+  },
+  {
+    "id": 12,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Vista de comparación rápida",
+    "description": "Marca fichas para revisarlas juntas sin salir del catálogo."
+  },
+  {
+    "id": 13,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Guía para nuevos visitantes",
+    "description": "Recorrido breve que explica las secciones principales."
+  },
+  {
+    "id": 14,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Glosario de términos",
+    "description": "Define palabras frecuentes relacionadas con las fichas y categorías."
+  },
+  {
+    "id": 15,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Centro de novedades filtrable",
+    "description": "Permite ordenar las actualizaciones por tema y fecha."
+  },
+  {
+    "id": 16,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Registro de cambios visual",
+    "description": "Muestra diferencias destacadas entre versiones publicadas."
+  },
+  {
+    "id": 17,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Verificador de enlaces",
+    "description": "Comprueba enlaces informativos y señala los que necesitan revisión."
+  },
+  {
+    "id": 18,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Panel de fuentes",
+    "description": "Organiza fuentes oficiales por tipo y fecha de consulta."
+  },
+  {
+    "id": 19,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Sugerencias por categoría",
+    "description": "Permite enviar ideas asociadas a una sección concreta."
+  },
+  {
+    "id": 20,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Votación local de ideas",
+    "description": "Permite marcar propuestas favoritas en este dispositivo."
+  },
+  {
+    "id": 21,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Exportar preferencias",
+    "description": "Guarda ajustes de visualización en un archivo local."
+  },
+  {
+    "id": 22,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Importar preferencias",
+    "description": "Restaura ajustes desde un archivo compatible."
+  },
+  {
+    "id": 23,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Respaldo de actividad",
+    "description": "Exporta favoritos, notas y colecciones en un archivo local."
+  },
+  {
+    "id": 24,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Panel de privacidad",
+    "description": "Explica qué datos se guardan localmente y qué servicios externos intervienen."
+  },
+  {
+    "id": 25,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Modo demostración guiada",
+    "description": "Abre ejemplos ficticios para conocer las funciones sin realizar acciones externas."
+  },
+  {
+    "id": 26,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Descubrimiento aleatorio",
+    "description": "Abre una ficha elegida al azar para explorar el catálogo de otra manera."
+  },
+  {
+    "id": 27,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Recomendador por intereses",
+    "description": "Sugiere categorías a partir de las secciones que el visitante consulta localmente."
+  },
+  {
+    "id": 28,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Mapa visual de categorías",
+    "description": "Representa las categorías y sus relaciones en un esquema navegable."
+  },
+  {
+    "id": 29,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Comparación de categorías",
+    "description": "Permite comparar el contenido y la cantidad de elementos de distintas categorías."
+  },
+  {
+    "id": 30,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Selección múltiple de fichas",
+    "description": "Selecciona varias fichas para realizar acciones locales en conjunto."
+  },
+  {
+    "id": 31,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Carpetas para favoritos",
+    "description": "Organiza los elementos guardados en carpetas independientes."
+  },
+  {
+    "id": 32,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Orden personalizado",
+    "description": "Permite ordenar favoritos mediante arrastrar y soltar."
+  },
+  {
+    "id": 33,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Elementos fijados",
+    "description": "Fija fichas importantes al comienzo de las listas personales."
+  },
+  {
+    "id": 34,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Papelera de elementos",
+    "description": "Conserva temporalmente elementos retirados de las listas antes de borrarlos."
+  },
+  {
+    "id": 35,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Etiquetas de color",
+    "description": "Asigna colores a etiquetas personales para reconocerlas más rápido."
+  },
+  {
+    "id": 36,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Resumen semanal",
+    "description": "Muestra un resumen semanal de la actividad guardada localmente."
+  },
+  {
+    "id": 37,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Gráfico de categorías visitadas",
+    "description": "Visualiza qué categorías se consultan con mayor frecuencia."
+  },
+  {
+    "id": 38,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Contador de sesiones",
+    "description": "Registra sesiones de navegación sin identificar al visitante."
+  },
+  {
+    "id": 39,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Migas de pan",
+    "description": "Muestra la ruta de navegación para volver a secciones anteriores."
+  },
+  {
+    "id": 40,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Panel de pestañas internas",
+    "description": "Permite alternar entre secciones abiertas sin perder el contexto."
+  },
+  {
+    "id": 41,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Buscador de preguntas frecuentes",
+    "description": "Filtra las preguntas frecuentes por palabras clave."
+  },
+  {
+    "id": 42,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Guía de atajos visible",
+    "description": "Muestra una hoja de referencia con los atajos disponibles."
+  },
+  {
+    "id": 43,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Resaltado de enlaces",
+    "description": "Permite distinguir visualmente los enlaces dentro del contenido."
+  },
+  {
+    "id": 44,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Espaciado de lectura",
+    "description": "Ajusta el espacio entre líneas y párrafos."
+  },
+  {
+    "id": 45,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Fondo personalizado",
+    "description": "Permite elegir fondos predefinidos para la interfaz."
+  },
+  {
+    "id": 46,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Ajuste de densidad visual",
+    "description": "Cambia el espacio entre tarjetas y controles."
+  },
+  {
+    "id": 47,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Tutorial por secciones",
+    "description": "Explica cada área del sitio mediante pasos breves."
+  },
+  {
+    "id": 48,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Comparador de versiones",
+    "description": "Presenta un resumen de las novedades entre dos versiones."
+  },
+  {
+    "id": 49,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Tablero de propuestas",
+    "description": "Agrupa sugerencias enviadas por tema y estado de revisión."
+  },
+  {
+    "id": 50,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Centro de datos locales",
+    "description": "Permite revisar y administrar los datos que el navegador conserva."
+  },
+  {
+    "id": 51,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Vista de fichas en mosaico",
+    "description": "Explora varias fichas en una cuadrícula compacta con información esencial."
+  },
+  {
+    "id": 52,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Ruta de descubrimiento",
+    "description": "Propone un recorrido por secciones que todavía no has visitado."
+  },
+  {
+    "id": 53,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Explorar por características",
+    "description": "Filtra elementos mediante características informativas compartidas."
+  },
+  {
+    "id": 54,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Ficha sorpresa diaria",
+    "description": "Destaca una ficha diferente cada día usando una selección local."
+  },
+  {
+    "id": 55,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Índice alfabético",
+    "description": "Navega por un índice de nombres ordenados alfabéticamente."
+  },
+  {
+    "id": 56,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Vista de elementos relacionados",
+    "description": "Agrupa fichas que comparten etiquetas o categorías."
+  },
+  {
+    "id": 57,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Colección temática destacada",
+    "description": "Presenta selecciones temáticas preparadas para explorar el catálogo."
+  },
+  {
+    "id": 58,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Grupos temporales",
+    "description": "Crea grupos de fichas para una sesión de navegación."
+  },
+  {
+    "id": 59,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Duplicados en favoritos",
+    "description": "Detecta entradas repetidas en las listas guardadas."
+  },
+  {
+    "id": 60,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Orden por fecha de guardado",
+    "description": "Organiza los favoritos desde el más reciente hasta el más antiguo."
+  },
+  {
+    "id": 61,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Orden por nombre",
+    "description": "Ordena listas personales alfabéticamente."
+  },
+  {
+    "id": 62,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Descripción de colecciones",
+    "description": "Añade una breve descripción a cada colección personal."
+  },
+  {
+    "id": 63,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Portada para colecciones",
+    "description": "Elige una ficha como imagen representativa de cada colección."
+  },
+  {
+    "id": 64,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Mover favoritos entre grupos",
+    "description": "Traslada elementos guardados entre colecciones."
+  },
+  {
+    "id": 65,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Selección de favoritos destacados",
+    "description": "Marca un conjunto pequeño de favoritos para acceso rápido."
+  },
+  {
+    "id": 66,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Lista de pendientes",
+    "description": "Guarda fichas que quieres revisar más tarde."
+  },
+  {
+    "id": 67,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Tamaño de tarjetas",
+    "description": "Ajusta el tamaño de las tarjetas del catálogo."
+  },
+  {
+    "id": 68,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Estilo de bordes",
+    "description": "Elige entre varios estilos visuales de bordes."
+  },
+  {
+    "id": 69,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Preferencia de animaciones",
+    "description": "Activa o reduce las animaciones de interfaz."
+  },
+  {
+    "id": 70,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Diseño compacto para móvil",
+    "description": "Usa una distribución más compacta en pantallas pequeñas."
+  },
+  {
+    "id": 71,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Panel de configuración rápida",
+    "description": "Reúne los ajustes visuales más usados en un solo lugar."
+  },
+  {
+    "id": 72,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Vista previa de temas",
+    "description": "Previsualiza un tema antes de aplicarlo."
+  },
+  {
+    "id": 73,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Restablecer apariencia",
+    "description": "Vuelve a los ajustes visuales iniciales con una acción."
+  },
+  {
+    "id": 74,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Contraste personalizado",
+    "description": "Permite elegir entre niveles de contraste predefinidos."
+  },
+  {
+    "id": 75,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Enfoque automático del contenido",
+    "description": "Lleva el foco al contenido principal al cambiar de sección."
+  },
+  {
+    "id": 76,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Controles con etiquetas claras",
+    "description": "Mejora los nombres accesibles de botones y controles."
+  },
+  {
+    "id": 77,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Lectura sin distracciones",
+    "description": "Oculta elementos secundarios mientras se consulta una ficha."
+  },
+  {
+    "id": 78,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Indicador de progreso de lectura",
+    "description": "Muestra cuánto contenido de una página se ha recorrido."
+  },
+  {
+    "id": 79,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Navegación por encabezados",
+    "description": "Ofrece un índice de encabezados para saltar entre apartados."
+  },
+  {
+    "id": 80,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Avisos de cambios de sección",
+    "description": "Anuncia los cambios de vista a tecnologías de asistencia."
+  },
+  {
+    "id": 81,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Ficha técnica ampliada",
+    "description": "Agrupa datos descriptivos en una sección ordenada."
+  },
+  {
+    "id": 82,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Cronología de actualizaciones",
+    "description": "Muestra los cambios del proyecto en una línea temporal."
+  },
+  {
+    "id": 83,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Diccionario de categorías",
+    "description": "Explica el significado y alcance de cada categoría."
+  },
+  {
+    "id": 84,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Panel de datos incompletos",
+    "description": "Identifica fichas que todavía necesitan información."
+  },
+  {
+    "id": 85,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Fuentes por ficha",
+    "description": "Permite consultar las referencias asociadas a cada entrada."
+  },
+  {
+    "id": 86,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Resumen imprimible",
+    "description": "Prepara una versión sencilla de una ficha para imprimir."
+  },
+  {
+    "id": 87,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Registro de correcciones",
+    "description": "Documenta correcciones de contenido realizadas en el catálogo."
+  },
+  {
+    "id": 88,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Vista previa de exportación",
+    "description": "Permite revisar los datos antes de generar un respaldo."
+  },
+  {
+    "id": 89,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Importación con vista previa",
+    "description": "Muestra qué elementos se añadirán antes de importar un archivo."
+  },
+  {
+    "id": 90,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Restablecer preferencias",
+    "description": "Borra únicamente los ajustes locales y conserva el resto de datos."
+  },
+  {
+    "id": 91,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Indicador de almacenamiento local",
+    "description": "Muestra cuánto espacio aproximado ocupan los datos guardados."
+  },
+  {
+    "id": 92,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Exportación selectiva",
+    "description": "Permite elegir qué grupos de datos incluir en una copia."
+  },
+  {
+    "id": 93,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Aviso de datos del navegador",
+    "description": "Explica qué información queda almacenada en el dispositivo."
+  },
+  {
+    "id": 94,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Centro de soluciones rápidas",
+    "description": "Reúne respuestas breves para problemas comunes de navegación."
+  },
+  {
+    "id": 95,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Consejos contextuales",
+    "description": "Muestra pequeñas explicaciones según la sección abierta."
+  },
+  {
+    "id": 96,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Guía de búsqueda avanzada",
+    "description": "Explica cómo combinar términos para encontrar resultados."
+  },
+  {
+    "id": 97,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Glosario emergente",
+    "description": "Aclara términos del catálogo al seleccionarlos."
+  },
+  {
+    "id": 98,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Recorrido para usuarios recurrentes",
+    "description": "Presenta funciones menos visibles a quienes ya conocen el sitio."
+  },
+  {
+    "id": 99,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Galería de colecciones públicas",
+    "description": "Permite mostrar colecciones editoriales sin datos personales."
+  },
+  {
+    "id": 100,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Encuesta de utilidad de fichas",
+    "description": "Recoge una valoración opcional sobre la claridad de la información."
+  },
+  {
+    "id": 101,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Panel de tareas personales",
+    "description": "Crea tareas, márcalas como completadas y elimina las que ya no necesites."
+  },
+  {
+    "id": 102,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Lista de compras de referencia",
+    "description": "Agrupa elementos que quieres consultar en una lista local."
+  },
+  {
+    "id": 103,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Colecciones anidadas",
+    "description": "Organiza colecciones dentro de otras colecciones."
+  },
+  {
+    "id": 104,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Archivador de colecciones",
+    "description": "Aparta colecciones antiguas sin eliminarlas."
+  },
+  {
+    "id": 105,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Etiquetas múltiples por ficha",
+    "description": "Asigna varias etiquetas descriptivas a una misma ficha."
+  },
+  {
+    "id": 106,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Notas por elemento",
+    "description": "Adjunta comentarios privados a elementos guardados."
+  },
+  {
+    "id": 107,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Orden por última modificación",
+    "description": "Ordena tus elementos según el momento de su último cambio."
+  },
+  {
+    "id": 108,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Plantillas de colecciones",
+    "description": "Crea colecciones nuevas a partir de estructuras predefinidas."
+  },
+  {
+    "id": 109,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Vista de lista detallada",
+    "description": "Consulta los elementos en filas con más datos visibles."
+  },
+  {
+    "id": 110,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Limpieza de elementos huérfanos",
+    "description": "Detecta referencias guardadas que ya no tienen una ficha asociada."
+  },
+  {
+    "id": 111,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Paletas de color guardadas",
+    "description": "Guarda combinaciones visuales propias para reutilizarlas."
+  },
+  {
+    "id": 112,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Fondos por sección",
+    "description": "Permite asignar un fondo diferente a cada área del sitio."
+  },
+  {
+    "id": 113,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Tipografía de lectura",
+    "description": "Cambia entre varias fuentes disponibles en el navegador."
+  },
+  {
+    "id": 114,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Ancho de contenido ajustable",
+    "description": "Ajusta el ancho máximo de los paneles de lectura."
+  },
+  {
+    "id": 115,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Esquinas configurables",
+    "description": "Selecciona el nivel de redondeo de tarjetas y controles."
+  },
+  {
+    "id": 116,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Densidad de información",
+    "description": "Alterna entre una vista resumida y otra más detallada."
+  },
+  {
+    "id": 117,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Paneles plegables",
+    "description": "Recoge secciones para despejar el espacio de trabajo."
+  },
+  {
+    "id": 118,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Barra lateral configurable",
+    "description": "Elige qué accesos aparecen en la navegación secundaria."
+  },
+  {
+    "id": 119,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Vista de alto contraste nocturno",
+    "description": "Aplica una variante nocturna con contraste reforzado."
+  },
+  {
+    "id": 120,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Preferencias por dispositivo",
+    "description": "Mantiene ajustes distintos según el tamaño de pantalla."
+  },
+  {
+    "id": 121,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Modo de navegación por teclado",
+    "description": "Resalta el elemento activo al recorrer la página con tabulador."
+  },
+  {
+    "id": 122,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Anuncios de resultados de búsqueda",
+    "description": "Comunica cuántos resultados quedan tras aplicar un filtro."
+  },
+  {
+    "id": 123,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Control de movimiento por sección",
+    "description": "Permite reducir animaciones en componentes concretos."
+  },
+  {
+    "id": 124,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Texto alternativo pendiente",
+    "description": "Localiza imágenes que necesitan una descripción accesible."
+  },
+  {
+    "id": 125,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Vista de lectura ampliada",
+    "description": "Aumenta el tamaño del contenido sin ampliar toda la interfaz."
+  },
+  {
+    "id": 126,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Resaltado de foco configurable",
+    "description": "Permite elegir un indicador de foco más visible."
+  },
+  {
+    "id": 127,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Enlaces externos identificados",
+    "description": "Distingue visualmente los enlaces que salen del sitio."
+  },
+  {
+    "id": 128,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Modo de lectura con teclado",
+    "description": "Incluye controles para avanzar entre bloques de contenido."
+  },
+  {
+    "id": 129,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Aviso de campos obligatorios",
+    "description": "Explica los requisitos de los campos antes de enviar un formulario."
+  },
+  {
+    "id": 130,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Comprobador de contraste local",
+    "description": "Evalúa la relación de contraste entre dos colores elegidos."
+  },
+  {
+    "id": 131,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Ficha de cambios por componente",
+    "description": "Documenta qué cambió en cada módulo de la interfaz."
+  },
+  {
+    "id": 132,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Panel de compatibilidad",
+    "description": "Resume las funciones disponibles según el navegador."
+  },
+  {
+    "id": 133,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Estado de recursos cargados",
+    "description": "Muestra qué archivos esenciales se han podido cargar."
+  },
+  {
+    "id": 134,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Registro de versiones de datos",
+    "description": "Identifica la versión de los formatos de respaldo."
+  },
+  {
+    "id": 135,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Glosario de abreviaturas",
+    "description": "Explica abreviaturas usadas en el contenido del sitio."
+  },
+  {
+    "id": 136,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Tarjetas de datos destacados",
+    "description": "Resume datos importantes en pequeños paneles comparables."
+  },
+  {
+    "id": 137,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Índice de documentación",
+    "description": "Agrupa los documentos del proyecto en una página de consulta."
+  },
+  {
+    "id": 138,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Notas de publicación por fecha",
+    "description": "Presenta las novedades ordenadas cronológicamente."
+  },
+  {
+    "id": 139,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Ficha de procedencia de recursos",
+    "description": "Documenta el origen y el uso previsto de cada recurso."
+  },
+  {
+    "id": 140,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Panel de integridad del catálogo",
+    "description": "Comprueba que las fichas tengan campos descriptivos básicos."
+  },
+  {
+    "id": 141,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Bloqueo de herramientas locales",
+    "description": "Permite ocultar las herramientas personales mientras compartes pantalla."
+  },
+  {
+    "id": 142,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Temporizador de limpieza de borradores",
+    "description": "Ofrece limpiar borradores locales antiguos bajo confirmación."
+  },
+  {
+    "id": 143,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Exportación con selección de campos",
+    "description": "Permite elegir qué campos personales se incluyen en un respaldo."
+  },
+  {
+    "id": 144,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Importación sin sobrescritura",
+    "description": "Añade datos de un respaldo sin reemplazar los actuales."
+  },
+  {
+    "id": 145,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Historial de exportaciones",
+    "description": "Registra localmente cuándo se creó una copia de seguridad."
+  },
+  {
+    "id": 146,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Resumen de almacenamiento por módulo",
+    "description": "Desglosa el espacio local usado por cada herramienta."
+  },
+  {
+    "id": 147,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Confirmación para borrar datos",
+    "description": "Solicita confirmación antes de eliminar información local."
+  },
+  {
+    "id": 148,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Modo de demostración limpio",
+    "description": "Abre una sesión de muestra sin mezclarla con datos guardados."
+  },
+  {
+    "id": 149,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Control de datos temporales",
+    "description": "Permite borrar únicamente los datos de la sesión actual."
+  },
+  {
+    "id": 150,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Aviso de enlaces de terceros",
+    "description": "Identifica cuándo una acción abre un servicio externo."
+  },
+  {
+    "id": 151,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Ruleta de categorías",
+    "description": "Elige una categoría al azar para descubrir contenido."
+  },
+  {
+    "id": 152,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Explorar elementos menos vistos",
+    "description": "Prioriza fichas con pocas visitas locales."
+  },
+  {
+    "id": 153,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Recorrido por fichas similares",
+    "description": "Sugiere un camino entre fichas que comparten características."
+  },
+  {
+    "id": 154,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Búsqueda por rango de cantidad",
+    "description": "Limita los resultados a un intervalo numérico."
+  },
+  {
+    "id": 155,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Búsqueda por inicial",
+    "description": "Filtra nombres y títulos por su primera letra."
+  },
+  {
+    "id": 156,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Explorador de novedades",
+    "description": "Separa las incorporaciones recientes del contenido anterior."
+  },
+  {
+    "id": 157,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Colección de inicio aleatoria",
+    "description": "Prepara una pequeña selección aleatoria al abrir el catálogo."
+  },
+  {
+    "id": 158,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Vista de categorías en árbol",
+    "description": "Presenta las categorías como una estructura jerárquica."
+  },
+  {
+    "id": 159,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Explorar por popularidad local",
+    "description": "Ordena fichas por interacciones registradas en este navegador."
+  },
+  {
+    "id": 160,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Modo descubrimiento sin repetición",
+    "description": "Evita mostrar de nuevo las últimas fichas sugeridas."
+  },
+  {
+    "id": 161,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Asistente de primeros pasos",
+    "description": "Explica las áreas principales mediante pasos breves."
+  },
+  {
+    "id": 162,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Preguntas frecuentes por tema",
+    "description": "Agrupa las preguntas según el área a la que pertenecen."
+  },
+  {
+    "id": 163,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Diagnóstico de almacenamiento",
+    "description": "Comprueba si el navegador permite guardar datos locales."
+  },
+  {
+    "id": 164,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Guía para restaurar respaldos",
+    "description": "Explica cómo recuperar archivos exportados."
+  },
+  {
+    "id": 165,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Ayuda para navegación móvil",
+    "description": "Describe gestos y controles disponibles en pantallas táctiles."
+  },
+  {
+    "id": 166,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Panel de estado de accesibilidad",
+    "description": "Resume los ajustes de accesibilidad activos."
+  },
+  {
+    "id": 167,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Consejos para organizar favoritos",
+    "description": "Sugiere métodos para mantener ordenadas las listas."
+  },
+  {
+    "id": 168,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Atajos personalizables",
+    "description": "Permite asignar combinaciones de teclado a acciones frecuentes."
+  },
+  {
+    "id": 169,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Centro de reportes locales",
+    "description": "Reúne mensajes de diagnóstico que el usuario puede copiar."
+  },
+  {
+    "id": 170,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Tutorial de modo sin conexión",
+    "description": "Explica qué se conserva cuando no hay internet."
+  },
+  {
+    "id": 171,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Muro de ideas personales",
+    "description": "Permite redactar propuestas y guardarlas localmente."
+  },
+  {
+    "id": 172,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Votación privada de propuestas",
+    "description": "Permite marcar las ideas que parecen más útiles."
+  },
+  {
+    "id": 173,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Colección editorial del mes",
+    "description": "Destaca una selección temática preparada por el proyecto."
+  },
+  {
+    "id": 174,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Plantillas compartibles sin datos privados",
+    "description": "Exporta una plantilla vacía para intercambiar estructuras."
+  },
+  {
+    "id": 175,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Registro de sugerencias enviadas",
+    "description": "Mantiene un historial local de propuestas redactadas."
+  },
+  {
+    "id": 176,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Tablero de prioridades",
+    "description": "Clasifica propuestas según urgencia e impacto estimado."
+  },
+  {
+    "id": 177,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Comentarios privados de revisión",
+    "description": "Añade observaciones personales a una propuesta."
+  },
+  {
+    "id": 178,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Lista de ideas descartadas",
+    "description": "Conserva propuestas archivadas sin mezclarlas con las activas."
+  },
+  {
+    "id": 179,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Paquetes de ideas por tema",
+    "description": "Agrupa propuestas relacionadas en conjuntos temáticos."
+  },
+  {
+    "id": 180,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Resumen de propuestas favoritas",
+    "description": "Genera un resumen exportable de las ideas marcadas."
+  },
+  {
+    "id": 181,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Gráfico de actividad por hora",
+    "description": "Agrupa interacciones locales por franjas horarias."
+  },
+  {
+    "id": 182,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Comparación entre semanas",
+    "description": "Compara recuentos locales de actividad entre semanas."
+  },
+  {
+    "id": 183,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Contador de búsquedas sin resultados",
+    "description": "Registra consultas que no encontraron coincidencias."
+  },
+  {
+    "id": 184,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Categorías más consultadas",
+    "description": "Muestra las categorías más abiertas en el navegador."
+  },
+  {
+    "id": 185,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Tiempo medio de lectura",
+    "description": "Estima el tiempo dedicado a secciones abiertas."
+  },
+  {
+    "id": 186,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Evolución de favoritos",
+    "description": "Resume cómo cambia la cantidad de elementos guardados."
+  },
+  {
+    "id": 187,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Resumen mensual exportable",
+    "description": "Prepara un informe local de actividad del mes."
+  },
+  {
+    "id": 188,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Mapa de clics por sección",
+    "description": "Cuenta las interacciones con las áreas principales."
+  },
+  {
+    "id": 189,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Tendencia de búsquedas",
+    "description": "Muestra los términos más repetidos en el historial local."
+  },
+  {
+    "id": 190,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Indicador de constancia",
+    "description": "Resume los días con actividad registrada."
+  },
+  {
+    "id": 191,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Historial de secciones visitadas",
+    "description": "Permite volver a áreas abiertas recientemente."
+  },
+  {
+    "id": 192,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Menú de navegación reducido",
+    "description": "Muestra solo las secciones que el usuario utiliza."
+  },
+  {
+    "id": 193,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Enlaces rápidos configurables",
+    "description": "Crea accesos directos a paneles concretos."
+  },
+  {
+    "id": 194,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Restaurar última sección",
+    "description": "Recupera el último panel abierto al volver al sitio."
+  },
+  {
+    "id": 195,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Navegación por migas dinámicas",
+    "description": "Muestra la ruta desde el inicio hasta el panel actual."
+  },
+  {
+    "id": 196,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Panel de pestañas guardadas",
+    "description": "Conserva accesos a secciones para otra sesión."
+  },
+  {
+    "id": 197,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Búsqueda global de secciones",
+    "description": "Busca simultáneamente títulos de paneles y herramientas."
+  },
+  {
+    "id": 198,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Atajo para saltar al contenido",
+    "description": "Añade un enlace visible al navegar con teclado."
+  },
+  {
+    "id": 199,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Menú contextual de tarjetas",
+    "description": "Ofrece acciones rápidas desde cada tarjeta."
+  },
+  {
+    "id": 200,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Selector de vista persistente",
+    "description": "Recuerda la última forma de visualización elegida."
+  },
+  {
+    "id": 201,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Plantillas de colecciones",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 202,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Modo compacto global",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 203,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Foco visible reforzado",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 204,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Ficha de procedencia",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 205,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Borrado por categoría",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 206,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Búsqueda con sinónimos",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 207,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Diagnóstico de funciones",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 208,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Borradores de sugerencias",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 209,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Resumen diario",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 210,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Menú de herramientas agrupado",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 211,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Duplicar colecciones",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 212,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Preferencia de contraste",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 213,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Saltar al contenido",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 214,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Fecha de actualización",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 215,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Vista previa del respaldo",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 216,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Filtro combinado",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 217,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Guía de errores comunes",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 218,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Plantilla de reporte",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 219,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Tendencia de favoritos",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 220,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Buscador de comandos ampliado",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 221,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Orden por fecha de guardado",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 222,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Tamaño de controles",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 223,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Pausar animaciones",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 224,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Glosario contextual",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 225,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Verificación de respaldo",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 226,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Orden alfabético",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 227,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Prueba de teclado",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 228,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Etiquetas de sugerencias",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 229,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Distribución de categorías",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 230,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Restaurar panel abierto",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 231,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Notas por elemento",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 232,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Tipografía de lectura",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 233,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Lectura de etiquetas",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 234,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Fuentes por plataforma",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 235,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Aviso de almacenamiento local",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 236,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Popularidad local",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 237,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Centro de accesos rápidos",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 238,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Prioridad de propuestas",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 239,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Consultas frecuentes",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 240,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Enlace de retorno",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 241,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Etiquetas sugeridas",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 242,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Ancho de contenido",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 243,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Indicador de foco",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 244,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Aviso de contenido demostrativo",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 245,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Exportación sin datos privados",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 246,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Resultados agrupados",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 247,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Tutorial de importación",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 248,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Historial de borradores",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 249,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Actividad por sección",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 250,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Navegación por teclado",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 251,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Archivo de colecciones",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 252,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Orden de paneles",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 253,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Contraste de texto",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 254,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Comparación de cambios",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 255,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Caducidad de temporales",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 256,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Búsqueda sin tildes",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 257,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Indicador de conexión",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 258,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Exportar una propuesta",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 259,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Informe de almacenamiento",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 260,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Panel lateral plegable",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 261,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Colecciones fijadas",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 262,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Secciones plegables",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 263,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Texto ampliado en diálogos",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 264,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Centro de estado",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 265,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Panel de permisos",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 266,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Búsqueda por descripción",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 267,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Ayuda contextual",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 268,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Lista de revisión",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 269,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Tiempo de sesión",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 270,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Pestañas de herramientas",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 271,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Contador por colección",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 272,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Paleta neutra",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 273,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Navegación por encabezados",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 274,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Ficha de compatibilidad",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 275,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Historial de exportaciones",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 276,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Comparación rápida",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 277,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Comprobador de recursos",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 278,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Resumen de comentarios",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 279,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Informe exportable",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 280,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Búsqueda de acciones",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 281,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Importación selectiva",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 282,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Vista de lista",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 283,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Estado anunciado",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 284,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Registro de revisión",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 285,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Restauración segura",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 286,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Historial de filtros",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 287,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Modo de demostración",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 288,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Votación privada",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 289,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Comparación mensual",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 290,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Ancla de sección",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  },
+  {
+    "id": 291,
+    "category": "organización",
+    "categoryLabel": "Organización",
+    "title": "Limpieza de duplicados",
+    "description": "Organiza contenido guardado con controles locales fáciles de revisar."
+  },
+  {
+    "id": 292,
+    "category": "personalización",
+    "categoryLabel": "Personalización",
+    "title": "Preferencias por dispositivo",
+    "description": "Adapta la interfaz y conserva la preferencia en este navegador."
+  },
+  {
+    "id": 293,
+    "category": "accesibilidad",
+    "categoryLabel": "Accesibilidad",
+    "title": "Controles táctiles amplios",
+    "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
+  },
+  {
+    "id": 294,
+    "category": "información",
+    "categoryLabel": "Información",
+    "title": "Resumen para imprimir",
+    "description": "Aporta contexto, procedencia y claridad a la información."
+  },
+  {
+    "id": 295,
+    "category": "privacidad",
+    "categoryLabel": "Privacidad",
+    "title": "Modo sin registro",
+    "description": "Permite administrar los datos que permanecen en el dispositivo."
+  },
+  {
+    "id": 296,
+    "category": "exploración",
+    "categoryLabel": "Exploración",
+    "title": "Exploración por etiquetas",
+    "description": "Facilita descubrir contenido mediante búsqueda y filtros."
+  },
+  {
+    "id": 297,
+    "category": "ayuda",
+    "categoryLabel": "Ayuda",
+    "title": "Guía de instalación PWA",
+    "description": "Ofrece asistencia contextual y diagnóstico de funciones."
+  },
+  {
+    "id": 298,
+    "category": "comunidad",
+    "categoryLabel": "Comunidad",
+    "title": "Plantillas de feedback",
+    "description": "Ordena borradores y propuestas sin publicarlos automáticamente."
+  },
+  {
+    "id": 299,
+    "category": "estadísticas",
+    "categoryLabel": "Estadísticas",
+    "title": "Registro de acciones",
+    "description": "Resume métricas locales sin identificar ni enviar datos."
+  },
+  {
+    "id": 300,
+    "category": "navegación",
+    "categoryLabel": "Navegación",
+    "title": "Menú móvil simplificado",
+    "description": "Reduce pasos de navegación y evita controles innecesarios."
+  }
+]
