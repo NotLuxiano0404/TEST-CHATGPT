@@ -56,17 +56,21 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 ├── offline.html
 ├── assets/
 │   ├── css/
-│   │   └── extra-features.css
+│   │   ├── extra-features.css
+│   │   └── feature-pack-02.css
 │   ├── icons/
 │   │   └── app-icon.svg
 │   ├── images/
 │   │   └── README.md
 │   └── js/
-│       └── extra-features.js
+│       ├── extra-features.js
+│       └── feature-pack-02.js
 ├── data/
-│   ├── features.json\n│   └── glossary.json
+│   ├── features.json
+│   └── glossary.json
 └── docs/
-    └── NEW-FEATURES.md
+    ├── NEW-FEATURES.md
+    └── FEATURE-PACK-02.md
 ```
 
 ## cómo funciona
