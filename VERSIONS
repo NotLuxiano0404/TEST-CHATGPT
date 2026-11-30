@@ -123,3 +123,11 @@ las entradas siguientes documentan únicamente este repositorio de pruebas. no m
 - añadido módulo TypeScript con contratos de datos y validadores reutilizables.
 - añadido esquema SQL para exportaciones SQLite opcionales.
 - documentados los lenguajes y sus usos; no se fuerzan etiquetas ni porcentajes de GitHub.
+
+
+## refactor estructural · noviembre de 2026
+
+- extraídos los estilos principales a `assets/css/site.css` y reducida la densidad de tarjetas y paneles.
+- migradas las 200 ideas existentes y añadidas 100 nuevas a `data/ideas.json`; el HTML conserva solo el contenedor.
+- añadidos 50 módulos de utilidades JavaScript y una API común reutilizable.
+- actualizado el service worker a v3 y añadidas auditoría Python y validaciones automáticas de JavaScript/JSON.

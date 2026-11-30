@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+const root=process.cwd();
+const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const ideas=JSON.parse(read('data/ideas.json'));
+if(ideas.length!==300)throw Error('deben existir 300 ideas');
+const ids=ideas.map(x=>x.id);
+if(new Set(ids).size!==300||Math.min(...ids)!==1||Math.max(...ids)!==300)throw Error('IDs de ideas inválidos');
+if(new Set(ideas.map(x=>x.title.toLocaleLowerCase('es'))).size!==300)throw Error('títulos repetidos');
+const html=read('index.html');
+if(/class="idea-card"/.test(html)||/<style>/i.test(html))throw Error('HTML contiene ideas o CSS incrustados');
+for(const asset of ['assets/css/site.css','assets/js/ideas-lab.js','assets/js/toolkit/index.js'])if(!html.includes(asset))throw Error('recurso no conectado: '+asset);
+const toolkit=read('assets/js/toolkit/index.js');
+const imports=[...toolkit.matchAll(/import \{(\w+)\} from '\.\/([^']+)'/g)];
+if(imports.length!==50)throw Error('el toolkit no importa 50 módulos');
+for(const [,name,file] of imports){const p='assets/js/toolkit/'+file;if(!fs.existsSync(path.join(root,p)))throw Error('falta '+p);if(!toolkit.includes(name))throw Error('no se exporta '+name)}
+const sw=read('service-worker.js');
+for(const [, , file] of imports)if(!sw.includes(file))throw Error('módulo fuera de caché: '+file);
+for(const [,file] of [['','ideas-lab.js'],['','data/ideas.json']])if(!sw.includes(file))throw Error('recurso fuera de caché: '+file);
+const scripts=[...html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
+for(const [,source] of scripts)if(source.trim())new vm.Script(source);
+console.log('validación completada: 300 ideas, 50 módulos, recursos conectados y scripts inline compilables.');
