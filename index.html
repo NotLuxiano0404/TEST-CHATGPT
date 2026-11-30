@@ -674,7 +674,7 @@
         <div class="feature-strip" aria-label="Actividad personal">
           <section class="feature-panel" id="favoritos"><h3>Mis favoritos</h3><ul class="feature-list" id="favorite-list"><li>Aún no guardas elementos.</li></ul></section>
           <section class="feature-panel" id="vistos-recientemente"><h3>Vistos recientemente</h3><ul class="feature-list" id="recent-list"><li>Los elementos que abras aparecerán aquí.</li></ul></section>
-          <section class="feature-panel"><h3>Tu espacio</h3><p>Guarda referencias y vuelve rápidamente a lo que ya consultaste. Esta información se conserva solo en este dispositivo.</p><div class="feature-actions"><button class="feature-action" type="button" id="clear-recent">Limpiar vistos</button></div></section>
+          <section class="feature-panel"><h3>Tu espacio</h3><p>Guarda referencias y vuelve rápidamente a lo que ya consultaste. Esta información se conserva solo en este dispositivo.</p><div class="feature-actions"><button class="feature-action" type="button" id="clear-recent">Limpiar vistos</button><button class="feature-action" type="button" id="export-favorites">Exportar favoritos</button><button class="feature-action" type="button" id="import-favorites-trigger">Importar copia</button><input id="import-favorites-file" type="file" accept="application/json,.json" hidden></div><p id="favorites-transfer-status" role="status" aria-live="polite"></p></section>
         </div>
           </section>
           <section class="catalog-page" aria-label="Página 3: ayuda y sugerencias">
@@ -1169,6 +1169,37 @@
     });
     const search=document.getElementById('package-search');
     const cards=[...document.querySelectorAll('.package-card')];
+    // copia local de favoritos: solo exporta e importa cantidades reconocidas por el catálogo.
+    const exportFavorites=document.getElementById('export-favorites');
+    const importFavoritesTrigger=document.getElementById('import-favorites-trigger');
+    const importFavoritesFile=document.getElementById('import-favorites-file');
+    const favoritesTransferStatus=document.getElementById('favorites-transfer-status');
+    exportFavorites.addEventListener('click',()=>{
+      const payload={format:'afterstore-favorites',version:1,favorites:favorites.filter(value=>cards.some(card=>Number(card.dataset.amount)===Number(value)))};
+      const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+      const url=URL.createObjectURL(blob);
+      const link=document.createElement('a');
+      link.href=url;link.download='afterstore-favoritos.json';link.click();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      favoritesTransferStatus.textContent=payload.favorites.length?'Copia de favoritos descargada.':'No tienes favoritos para exportar todavía.';
+    });
+    importFavoritesTrigger.addEventListener('click',()=>importFavoritesFile.click());
+    importFavoritesFile.addEventListener('change',async()=>{
+      const file=importFavoritesFile.files?.[0];
+      if(!file)return;
+      try{
+        if(file.size>100000)throw new Error('El archivo es demasiado grande.');
+        const data=JSON.parse(await file.text());
+        if(data?.format!=='afterstore-favorites'||data?.version!==1||!Array.isArray(data.favorites))throw new Error('El archivo no tiene un formato de favoritos válido.');
+        const valid=data.favorites.filter(value=>Number.isSafeInteger(Number(value))&&cards.some(card=>Number(card.dataset.amount)===Number(value)));
+        favorites=[...new Set([...valid,...favorites])].slice(0,30);
+        safeWrite('afterstore-favorites',favorites);
+        renderSavedLists();syncFavoriteButton();
+        favoritesTransferStatus.textContent='Importación completada. Se recuperaron '+valid.length+' favoritos válidos.';
+      }catch(error){
+        favoritesTransferStatus.textContent=error.message||'No se pudo leer ese archivo.';
+      }finally{importFavoritesFile.value='';}
+    });
     const grid=document.getElementById('package-grid');
     const count=document.getElementById('result-count');
     const empty=document.getElementById('empty-state');
