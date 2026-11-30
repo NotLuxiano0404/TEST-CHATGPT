@@ -1403,7 +1403,7 @@
     "id": 201,
     "category": "organización",
     "categoryLabel": "Organización",
-    "title": "Plantillas de colecciones",
+    "title": "Colecciones por plantilla",
     "description": "Organiza contenido guardado con controles locales fáciles de revisar."
   },
   {
@@ -1543,7 +1543,7 @@
     "id": 221,
     "category": "organización",
     "categoryLabel": "Organización",
-    "title": "Orden por fecha de guardado",
+    "title": "Orden temporal avanzado",
     "description": "Organiza contenido guardado con controles locales fáciles de revisar."
   },
   {
@@ -1613,14 +1613,14 @@
     "id": 231,
     "category": "organización",
     "categoryLabel": "Organización",
-    "title": "Notas por elemento",
+    "title": "Anotaciones por ficha",
     "description": "Organiza contenido guardado con controles locales fáciles de revisar."
   },
   {
     "id": 232,
     "category": "personalización",
     "categoryLabel": "Personalización",
-    "title": "Tipografía de lectura",
+    "title": "Fuente de lectura configurable",
     "description": "Adapta la interfaz y conserva la preferencia en este navegador."
   },
   {
@@ -1907,7 +1907,7 @@
     "id": 273,
     "category": "accesibilidad",
     "categoryLabel": "Accesibilidad",
-    "title": "Navegación por encabezados",
+    "title": "Recorrido estructural por encabezados",
     "description": "Mejora el uso con teclado, lectores de pantalla y pantallas táctiles."
   },
   {
@@ -1921,7 +1921,7 @@
     "id": 275,
     "category": "privacidad",
     "categoryLabel": "Privacidad",
-    "title": "Historial de exportaciones",
+    "title": "Registro de copias exportadas",
     "description": "Permite administrar los datos que permanecen en el dispositivo."
   },
   {
@@ -2040,7 +2040,7 @@
     "id": 292,
     "category": "personalización",
     "categoryLabel": "Personalización",
-    "title": "Preferencias por dispositivo",
+    "title": "Ajustes independientes por navegador",
     "description": "Adapta la interfaz y conserva la preferencia en este navegador."
   },
   {
