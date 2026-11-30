@@ -115,3 +115,11 @@ las entradas siguientes documentan únicamente este repositorio de pruebas. no m
 - añadido un segundo módulo independiente con diez herramientas funcionales: tareas, cuadernos múltiples, temas, historial de búsqueda, marcadores de lectura, temporizador, descubrimiento aleatorio, glosario, panel de métricas y respaldo de herramientas.
 - añadidos estilos dedicados y un glosario JSON independiente.
 - actualizado el inventario de funcionalidades y la documentación del proyecto.
+
+
+## herramientas y lenguajes de desarrollo
+
+- añadido auditor Python de solo lectura para comprobar tarjetas, inventario, glosario y referencias de módulos.
+- añadido módulo TypeScript con contratos de datos y validadores reutilizables.
+- añadido esquema SQL para exportaciones SQLite opcionales.
+- documentados los lenguajes y sus usos; no se fuerzan etiquetas ni porcentajes de GitHub.
