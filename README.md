@@ -1,71 +1,91 @@
-# AfterStore
+# TEST-CHATGPT · laboratorio AfterStore
 
-sitio web responsive de afterstore, desarrollado con html, css y javascript. presenta la identidad visual del proyecto, un catálogo demostrativo, información de plataformas y herramientas de navegación.
+Repositorio de pruebas y experimentación basado en la interfaz demostrativa de AfterStore. Este proyecto tiene su propio código y evolución; **no es el repositorio de producción AfterStore**.
 
-## publicación actual
+- **repositorio:** https://github.com/NotLuxiano0404/TEST-CHATGPT
+- **rama principal:** `main`
+- **entrada del sitio:** `index.html`
+- **tecnologías:** HTML, CSS y JavaScript sin framework ni compilación.
 
-- **versión de publicación:** v9.1
-- **sitio:** https://afterstore.pages.dev/
-- **repositorio:** https://github.com/NotLuxiano0404/AfterStore
+## qué contiene
 
-la versión actual registrada del proyecto es v9.1. consulta [VERSIONS](./VERSIONS) para el historial completo.
+### interfaz y catálogo
+- navegación adaptable, menú, portada y paneles informativos.
+- catálogo demostrativo con búsqueda, filtros y fichas de referencia.
+- favoritos, elementos recientes y copias locales de favoritos.
+- paneles de preguntas frecuentes, novedades e información oficial.
+- herramientas de accesibilidad: tamaño de texto, contraste y reducción de movimiento.
 
-## funcionalidades
+### laboratorio de ideas
+- 100 propuestas numeradas.
+- buscador y filtros por categoría.
+- guardado local de ideas, exportación y limpieza de la lista.
+- cada tarjeta tiene su propio control para guardar la propuesta.
 
-- portada con identidad visual y navegación adaptable.
-- menú con inicio, detalles, novedades, preguntas frecuentes, información oficial, favoritos y catálogo.
-- catálogo organizado en tres páginas deslizables, compatible con gestos táctiles, flechas, indicadores y teclado.
-- búsqueda y filtros de categorías.
-- categoría demostrativa de roblox con 22 cantidades de referencia de robux y buscador de paquetes.
-- fichas informativas que indican que los paquetes son ficticios, no tienen precio y no se pueden comprar desde este sitio.
-- favoritos y elementos vistos recientemente, guardados localmente en el navegador.
-- panel de información oficial con enlaces a recursos autorizados.
-- sección de novedades y preguntas frecuentes.
-- formulario de sugerencias integrado con EmailJS.
-- reportes de errores que se preparan y copian localmente.
-- ajustes de accesibilidad: tamaño de texto, alto contraste y reducción de movimiento.
-- diseño adaptable a móviles y escritorio, con fondo estático para evitar el coste de una animación ambiental continua.
+### diez herramientas adicionales
+1. paleta de comandos (`Ctrl/⌘ + K`).
+2. notas rápidas con guardado local y exportación TXT.
+3. comparador de paquetes de referencia.
+4. barra de progreso de lectura.
+5. botón para volver al inicio.
+6. contador de racha de visitas.
+7. ayuda de atajos de teclado (`?`).
+8. avisos accesibles.
+9. resumen local de actividad.
+10. soporte PWA y página de respaldo sin conexión.
 
-## alcance y demostración
-
-afterstore es un proyecto informativo y demostrativo. las cantidades de robux son referencias visuales, no ofertas ni productos disponibles para la compra. el sitio no procesa pagos ni ofrece un sistema de checkout.
-
-cualquier producto de terceros debe consultarse o adquirirse exclusivamente mediante los canales oficiales y autorizados de la plataforma correspondiente. la presencia de una categoría o cantidad no implica disponibilidad, patrocinio ni afiliación.
-
-el formulario de sugerencias utiliza un servicio externo de envío de correo (EmailJS). no incluyas contraseñas, datos financieros, información personal ni contenido sensible en las sugerencias.
-
-## tecnologías
-
-- html
-- css
-- javascript vanilla
-- EmailJS Browser SDK, cargado desde CDN para el formulario de sugerencias
-
-no se utiliza un framework de interfaz ni un proceso de compilación. el comportamiento principal está implementado en `index.html`.
-
-## estructura principal
+## estructura
 
 ```text
 .
 ├── index.html
-├── VERSIONS
 ├── README.md
-└── assets/
-    └── images/
-        ├── README.md
-        ├── afterstorelogo1.png
-        ├── robloxlogo1.png
-        ├── robuxlogo1.png
-        ├── robloxbackground1.jpeg
-        └──  afterstorebackground1.jpeg
+├── VERSIONS
+├── manifest.webmanifest
+├── service-worker.js
+├── offline.html
+├── assets/
+│   ├── css/
+│   │   └── extra-features.css
+│   ├── icons/
+│   │   └── app-icon.svg
+│   ├── images/
+│   │   └── README.md
+│   └── js/
+│       └── extra-features.js
+├── data/
+│   └── features.json
+└── docs/
+    └── NEW-FEATURES.md
 ```
 
-## desarrollo y publicación
+## cómo funciona
 
-el archivo principal es `index.html`. los cambios del proyecto se integran en la rama `main`. cloudflare pages está configurado para publicar el sitio desde el repositorio.
+No hay instalación de dependencias ni paso de compilación. Abre `index.html` mediante un servidor estático para probar todas las funciones. Para probar el service worker y la instalación PWA, utiliza HTTPS o localhost; abrir el archivo directamente con `file://` no habilita esas funciones.
 
-al no existir un proceso de compilación, no se requiere un comando de build y la raíz del repositorio es la carpeta de publicación.
+El archivo principal carga los estilos y el módulo JavaScript adicionales. El manifiesto describe la instalación; el service worker almacena recursos de la aplicación para visitas posteriores y ofrece `offline.html` como alternativa de navegación cuando no hay conexión.
 
-## estado del proyecto
+## datos y privacidad
 
-afterstore continúa en construcción. las categorías, cantidades y fichas del catálogo conservan su carácter demostrativo. el historial de versiones se mantiene en [VERSIONS](./VERSIONS).
+Las funciones nuevas no necesitan una cuenta ni un servidor propio. Los datos de notas, comparaciones, racha y actividad se guardan en el almacenamiento local del navegador. Los favoritos e ideas guardadas también permanecen en el dispositivo. Borrar los datos del navegador puede eliminar esos registros; exporta una copia cuando quieras conservarlos.
+
+El formulario de sugerencias existente utiliza EmailJS como servicio externo. No escribas contraseñas, datos financieros ni información personal sensible en formularios o notas compartidas.
+
+## alcance del catálogo
+
+Las cantidades de Robux son elementos demostrativos e informativos. No representan ofertas, precios ni disponibilidad, y el sitio no procesa pagos ni proporciona un checkout. Cualquier producto de terceros debe consultarse mediante los canales oficiales y autorizados de la plataforma correspondiente.
+
+## documentación
+
+- [documentación de las diez funciones](./docs/NEW-FEATURES.md)
+- [inventario de funciones en JSON](./data/features.json)
+- [descripción de los recursos gráficos](./assets/images/README.md)
+- [historial de cambios de este repositorio](./VERSIONS)
+
+## mantenimiento
+
+- conserva las rutas de los recursos al mover archivos.
+- actualiza `data/features.json` y la documentación cuando incorpores funciones.
+- al cambiar recursos esenciales, actualiza la lista `CORE` y la versión de caché de `service-worker.js`.
+- prueba el sitio en móvil y escritorio, además de comprobar teclado, lectores de pantalla y modo sin conexión.
+- mantén secretos y claves privadas fuera del repositorio y del JavaScript del navegador.
