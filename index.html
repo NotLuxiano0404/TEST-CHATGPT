@@ -1028,6 +1028,7 @@
       catalog.hidden=false;
       detailsPanel.hidden=true;
       officialPanel.hidden=true;
+      if(typeof ideasPanel!=='undefined')ideasPanel.hidden=true;
       requestAnimationFrame(equalizeCatalogPages);
       history.replaceState(null,'','#catalogo');
       catalog.scrollIntoView({behavior:'smooth',block:'start'});
@@ -1064,6 +1065,7 @@
         document.getElementById('roblox').hidden=true;
         document.getElementById('roblox-category').setAttribute('aria-expanded','false');
         officialPanel.hidden=true;
+        if(typeof ideasPanel!=='undefined')ideasPanel.hidden=true;
         detailsPanel.hidden=false;
         const targetId=link.getAttribute('href').slice(1);
         history.replaceState(null,'','#'+targetId);
@@ -1145,6 +1147,7 @@
         event.preventDefault();
         showCatalog();
         detailsPanel.hidden=true;
+        if(typeof ideasPanel!=='undefined')ideasPanel.hidden=true;
         officialPanel.hidden=false;
         robloxPanel.hidden=true;
         categoryLink.setAttribute('aria-expanded','false');
