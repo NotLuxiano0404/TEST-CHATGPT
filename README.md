@@ -17,12 +17,12 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 - herramientas de accesibilidad: tamaño de texto, contraste y reducción de movimiento.
 
 ### laboratorio de ideas
-- 100 propuestas numeradas.
+- 200 propuestas numeradas.
 - buscador y filtros por categoría.
 - guardado local de ideas, exportación y limpieza de la lista.
 - cada tarjeta tiene su propio control para guardar la propuesta.
 
-### diez herramientas adicionales
+### veinte herramientas adicionales
 1. paleta de comandos (`Ctrl/⌘ + K`).
 2. notas rápidas con guardado local y exportación TXT.
 3. comparador de paquetes de referencia.
@@ -33,6 +33,16 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 8. avisos accesibles.
 9. resumen local de actividad.
 10. soporte PWA y página de respaldo sin conexión.
+11. tablero de tareas local.
+12. cuadernos múltiples con exportación TXT.
+13. temas visuales para herramientas.
+14. historial de búsquedas.
+15. marcadores de lectura.
+16. temporizador de concentración.
+17. descubrimiento aleatorio de fichas.
+18. glosario consultable.
+19. panel de métricas locales.
+20. respaldo e importación de herramientas.
 
 ## estructura
 
@@ -54,7 +64,7 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 │   └── js/
 │       └── extra-features.js
 ├── data/
-│   └── features.json
+│   ├── features.json\n│   └── glossary.json
 └── docs/
     └── NEW-FEATURES.md
 ```
@@ -77,7 +87,7 @@ Las cantidades de Robux son elementos demostrativos e informativos. No represent
 
 ## documentación
 
-- [documentación de las diez funciones](./docs/NEW-FEATURES.md)
+- [documentación de las primeras diez funciones](./docs/NEW-FEATURES.md)\n- [documentación del segundo paquete](./docs/FEATURE-PACK-02.md)
 - [inventario de funciones en JSON](./data/features.json)
 - [descripción de los recursos gráficos](./assets/images/README.md)
 - [historial de cambios de este repositorio](./VERSIONS)
