@@ -1,0 +1,56 @@
+{
+  "project": "TEST-CHATGPT",
+  "version": 1,
+  "features": [
+    {
+      "id": "command-palette",
+      "name": "paleta de comandos",
+      "storage": "none"
+    },
+    {
+      "id": "quick-notes",
+      "name": "notas rápidas",
+      "storage": "localStorage:test-chatgpt-notes"
+    },
+    {
+      "id": "package-compare",
+      "name": "comparador de paquetes",
+      "storage": "localStorage:test-chatgpt-compare"
+    },
+    {
+      "id": "reading-progress",
+      "name": "progreso de lectura",
+      "storage": "none"
+    },
+    {
+      "id": "back-to-top",
+      "name": "volver arriba",
+      "storage": "none"
+    },
+    {
+      "id": "visit-streak",
+      "name": "racha de visitas",
+      "storage": "localStorage:test-chatgpt-visit"
+    },
+    {
+      "id": "keyboard-help",
+      "name": "ayuda de atajos",
+      "storage": "none"
+    },
+    {
+      "id": "accessible-toasts",
+      "name": "avisos accesibles",
+      "storage": "none"
+    },
+    {
+      "id": "activity-summary",
+      "name": "resumen de actividad local",
+      "storage": "localStorage:test-chatgpt-activity"
+    },
+    {
+      "id": "offline-pwa",
+      "name": "modo sin conexión e instalación",
+      "storage": "cache API"
+    }
+  ]
+}
