@@ -107,3 +107,11 @@ las entradas siguientes documentan únicamente este repositorio de pruebas. no m
 - incorporación de manifiesto PWA, service worker, icono vectorial y página alternativa sin conexión.
 - documentación técnica y listado estructurado de funcionalidades en `docs/NEW-FEATURES.md` y `data/features.json`.
 - actualización de la documentación principal para reflejar la estructura y las limitaciones reales del proyecto.
+
+
+## segundo paquete de ampliaciones de TEST-CHATGPT
+
+- laboratorio ampliado de 100 a 200 propuestas únicas, con numeración continua, guardado individual y filtros existentes.
+- añadido un segundo módulo independiente con diez herramientas funcionales: tareas, cuadernos múltiples, temas, historial de búsqueda, marcadores de lectura, temporizador, descubrimiento aleatorio, glosario, panel de métricas y respaldo de herramientas.
+- añadidos estilos dedicados y un glosario JSON independiente.
+- actualizado el inventario de funcionalidades y la documentación del proyecto.
