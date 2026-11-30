@@ -68,10 +68,21 @@ Repositorio de pruebas y experimentación basado en la interfaz demostrativa de 
 ├── data/
 │   ├── features.json
 │   └── glossary.json
+├── tools/
+│   └── audit_repository.py
+├── types/
+│   └── project.ts
+├── database/
+│   └── schema.sql
 └── docs/
     ├── NEW-FEATURES.md
-    └── FEATURE-PACK-02.md
+    ├── FEATURE-PACK-02.md
+    └── PROGRAMMING-LANGUAGES.md
 ```
+
+## lenguajes de desarrollo
+
+El proyecto contiene HTML, CSS, JavaScript, Python, TypeScript y SQL. Python valida la estructura del repositorio, TypeScript define contratos y validadores de datos, y SQL documenta un esquema opcional de exportación SQLite. Consulta [la guía de lenguajes](./docs/PROGRAMMING-LANGUAGES.md).
 
 ## cómo funciona
 
@@ -91,7 +102,9 @@ Las cantidades de Robux son elementos demostrativos e informativos. No represent
 
 ## documentación
 
-- [documentación de las primeras diez funciones](./docs/NEW-FEATURES.md)\n- [documentación del segundo paquete](./docs/FEATURE-PACK-02.md)
+- [documentación de las primeras diez funciones](./docs/NEW-FEATURES.md)
+- [documentación del segundo paquete](./docs/FEATURE-PACK-02.md)
+- [lenguajes y herramientas de desarrollo](./docs/PROGRAMMING-LANGUAGES.md)
 - [inventario de funciones en JSON](./data/features.json)
 - [descripción de los recursos gráficos](./assets/images/README.md)
 - [historial de cambios de este repositorio](./VERSIONS)
